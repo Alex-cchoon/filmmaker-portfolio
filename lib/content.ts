@@ -41,7 +41,7 @@ export const getVideos = cache(async (): Promise<Video[]> => {
         roles: [...p.roles] as Role[],
         description: p.description || undefined,
         awards: p.awards.filter(Boolean),
-        moreVideos: (p.moreVideos ?? []).filter((u): u is string => !!u),
+        moreVideos: (p.moreVideos ?? []).filter((m) => !!m.url).map((m) => ({ url: m.url!, label: m.label || undefined })),
         stills: p.stills.map(imagePath).filter((s): s is string => !!s),
         stats: p.stats.filter((s) => s.value || s.label),
       };

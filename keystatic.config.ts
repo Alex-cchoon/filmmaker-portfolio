@@ -49,11 +49,17 @@ export default config({
               description: "YouTube, Vimeo or Instagram reel link",
               validation: { isRequired: true },
             }),
-            moreVideos: fields.array(fields.url({ label: "Video link" }), {
-              label: "More videos (for a series — shown side by side with the first)",
-              description: "Add the other reels or episodes here. The main video link above is shown first.",
-              itemLabel: (props) => props.value || "New video",
-            }),
+            moreVideos: fields.array(
+              fields.object({
+                url: fields.url({ label: "Video link" }),
+                label: fields.text({ label: "Caption (optional)", description: "e.g. 30s cut, Speaker sizzle — Lex" }),
+              }),
+              {
+                label: "More videos (for a series — shown with the first)",
+                description: "Add the other reels, cut-downs or episodes here. The main video link above is shown first.",
+                itemLabel: (props) => props.fields.label.value || props.fields.url.value || "New video",
+              }
+            ),
             thumbnail: fields.image({
               label: "Cover image",
               description:

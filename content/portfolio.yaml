@@ -23,6 +23,7 @@ projects:
     caseStudy:
       discriminant: false
     trimBorder: false
+    moreVideos: []
   - title:
       name: Meet Yu Wei — Scholar Feature
       slug: meet-yu-wei
@@ -57,6 +58,7 @@ projects:
       discriminant: false
     thumbnail: meet-yu-wei/cover.jpg
     trimBorder: false
+    moreVideos: []
   - title:
       name: Adidas x NTU uShop
       slug: adidas-ntu-ushop
@@ -91,6 +93,7 @@ projects:
       discriminant: false
     thumbnail: adidas-ntu-ushop/cover.jpg
     trimBorder: false
+    moreVideos: []
   - title:
       name: Boulder+
       slug: boulder-plus
@@ -119,6 +122,7 @@ projects:
       discriminant: false
     thumbnail: boulder-plus/cover.jpg
     trimBorder: false
+    moreVideos: []
   - title:
       name: Gurasu House
       slug: gurasu-house
@@ -146,6 +150,7 @@ projects:
       discriminant: false
     thumbnail: gurasu-house/cover.jpg
     trimBorder: false
+    moreVideos: []
   - title:
       name: WKWSCI Open House 2025
       slug: wkwsci-open-house-2025
@@ -174,6 +179,7 @@ projects:
         brief: Show prospective students the range of paths open to them at WKWSCI’s Open House 2025.
         approach: A mixed-media concept built around blind boxes — live action and animation, with each reveal landing on a new possibility.
     trimBorder: false
+    moreVideos: []
   - title:
       name: Nexon Engineering 10 Year Anniversary
       slug: nexon-10-years
@@ -200,6 +206,7 @@ projects:
     caseStudy:
       discriminant: false
     trimBorder: false
+    moreVideos: []
   - title:
       name: NX Recycling
       slug: nx-recycling
@@ -232,14 +239,18 @@ projects:
       discriminant: false
     thumbnail: nx-recycling/cover.jpg
     trimBorder: false
+    moreVideos: []
   - title:
       name: STB x WILD x RWS/Mandai Wildlife Reserve — Singapore Day Off
       slug: singapore-day-off
     url: https://www.instagram.com/reel/DgzTeHiMQnG/
     moreVideos:
-      - https://www.instagram.com/reel/DfHPO53MPvn/
-      - https://www.instagram.com/reel/DZUiA2siWW8/
-      - https://www.instagram.com/reel/DWfy4xREbFs/
+      - url: https://www.instagram.com/reel/DfHPO53MPvn/
+        label: ''
+      - url: https://www.instagram.com/reel/DZUiA2siWW8/
+        label: ''
+      - url: https://www.instagram.com/reel/DWfy4xREbFs/
+        label: ''
     thumbnail: singapore-day-off/cover.jpg
     trimBorder: false
     client: Singapore Tourism Board × WILD × Resorts World Sentosa, Mandai Wildlife Reserve
@@ -265,22 +276,28 @@ projects:
       name: Profound — Zero Click Singapore 2026
       slug: profound-zero-click-singapore
     url: https://www.youtube.com/watch?v=To8Y6DZs2Yo
-    moreVideos: []
+    moreVideos:
+      - url: https://www.youtube.com/watch?v=QEZ1-W7auLk
+        label: 30s highlight
+      - url: https://www.youtube.com/watch?v=tQC9n-CdLqk
+        label: Speaker sizzle — Josh Blyskal
+      - url: https://www.youtube.com/watch?v=vy4MSIdBP5Q
+        label: Speaker sizzle — Lex
     trimBorder: false
     client: Profound
     location: Raffles Singapore
     year: 2026
     category: Corporate
-    format: Event highlight film
+    format: Event highlight + speaker sizzles
     roles:
       - Director
-    description: A 90-second highlight film for Zero Click Singapore 2026, Profound’s gathering of marketing leaders on how AI search is changing marketing. Held at Raffles Singapore, it was the last stop of Profound’s Zero Click World Tour after London and Sydney.
+    description: Event films for Zero Click Singapore 2026, Profound’s gathering of marketing leaders on how AI search is changing marketing. Held at Raffles Singapore, it was the last stop of Profound’s Zero Click World Tour after London and Sydney. Delivered as a 90-second highlight, a 30-second cut and speaker sizzles.
     stills: []
     stats:
       - value: 400+
         label: Attendees
-      - value: 90s
-        label: Highlight
+      - value: '4'
+        label: Films
     awards: []
     slide:
       discriminant: false
@@ -314,6 +331,7 @@ projects:
         brief: Follow the Cambodia water polo team’s journey leading up to its debut at the 2023 Southeast Asian Games.
         approach: Stay close to the players through training and match days, and let the pressure of a home Games carry the story.
     trimBorder: true
+    moreVideos: []
   - title:
       name: Word Whiz Extensions — Season 3
       slug: word-whiz-extensions
@@ -341,6 +359,7 @@ projects:
       discriminant: false
     caseStudy:
       discriminant: false
+    moreVideos: []
   - title:
       name: Moments Before Magic
       slug: moments-before-magic
@@ -362,6 +381,7 @@ projects:
     caseStudy:
       discriminant: false
     trimBorder: false
+    moreVideos: []
   - title:
       name: TAFEP — Flexible Work Arrangements
       slug: tafep-flexible-work
@@ -382,6 +402,7 @@ projects:
     caseStudy:
       discriminant: false
     trimBorder: false
+    moreVideos: []
   - title:
       name: The Meat Club — Video 1
       slug: the-meat-club-1
@@ -403,6 +424,7 @@ projects:
     caseStudy:
       discriminant: false
     trimBorder: false
+    moreVideos: []
   - title:
       name: The Meat Club — Video 2
       slug: the-meat-club-2
@@ -424,6 +446,7 @@ projects:
     caseStudy:
       discriminant: false
     trimBorder: false
+    moreVideos: []
   - title:
       name: The Meat Club — Video 3
       slug: the-meat-club-3
@@ -445,3 +468,4 @@ projects:
     caseStudy:
       discriminant: false
     trimBorder: false
+    moreVideos: []
