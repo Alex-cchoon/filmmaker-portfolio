@@ -247,7 +247,8 @@ projects:
     year: 2026
     category: Commercial
     format: Social series · Instagram reels
-    roles: []
+    roles:
+      - DP
     description: 싱가포르 DAY OFF! (Singapore Day Off), a social series for the Singapore Tourism Board with WILD. Korean talent spend a day off in Singapore and share their itinerary, released as Instagram reels featuring Resorts World Sentosa and Mandai Wildlife Reserve.
     stills: []
     stats:
