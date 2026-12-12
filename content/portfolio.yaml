@@ -262,6 +262,31 @@ projects:
     caseStudy:
       discriminant: false
   - title:
+      name: Profound — Zero Click Singapore 2026
+      slug: profound-zero-click-singapore
+    url: https://www.youtube.com/watch?v=To8Y6DZs2Yo
+    moreVideos: []
+    trimBorder: false
+    client: Profound
+    location: Raffles Singapore
+    year: 2026
+    category: Corporate
+    format: Event highlight film
+    roles:
+      - Director
+    description: A 90-second highlight film for Zero Click Singapore 2026, Profound’s gathering of marketing leaders on how AI search is changing marketing. Held at Raffles Singapore, it was the last stop of Profound’s Zero Click World Tour after London and Sydney.
+    stills: []
+    stats:
+      - value: 400+
+        label: Attendees
+      - value: 90s
+        label: Highlight
+    awards: []
+    slide:
+      discriminant: false
+    caseStudy:
+      discriminant: false
+  - title:
       name: Baltek
       slug: baltek
     url: https://www.youtube.com/watch?v=iALANyNEF6c
