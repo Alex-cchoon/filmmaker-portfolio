@@ -30,6 +30,8 @@ export type Video = {
   title: string;
   url: string;
   thumbnail?: string;
+  /** Extra videos for a series; shown side by side with `url` on the project page. */
+  moreVideos?: string[];
   /** Zoom the cover in to hide a black frame around the picture. */
   trimBorder?: boolean;
   year?: number;

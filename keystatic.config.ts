@@ -48,6 +48,11 @@ export default config({
               description: "YouTube, Vimeo or Instagram reel link",
               validation: { isRequired: true },
             }),
+            moreVideos: fields.array(fields.url({ label: "Video link" }), {
+              label: "More videos (for a series — shown side by side with the first)",
+              description: "Add the other reels or episodes here. The main video link above is shown first.",
+              itemLabel: (props) => props.value || "New video",
+            }),
             thumbnail: fields.image({
               label: "Cover image",
               description:

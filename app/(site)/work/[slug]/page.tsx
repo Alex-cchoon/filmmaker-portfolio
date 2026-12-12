@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import VideoEmbed from "@/components/project/VideoEmbed";
+import VideoGrid from "@/components/project/VideoGrid";
 import Stills from "@/components/project/Stills";
 import { ProjectTile } from "@/components/home/Work";
 import { getSite, getVideos } from "@/lib/content";
@@ -75,7 +76,7 @@ export default async function ProjectPage({ params }: Params) {
 
       {/* Film */}
       <section className="px-6 md:px-8 max-w-[1280px] mx-auto">
-        <VideoEmbed v={v} />
+        {v.moreVideos?.length ? <VideoGrid v={v} /> : <VideoEmbed v={v} />}
       </section>
 
       {/* Role + about */}
