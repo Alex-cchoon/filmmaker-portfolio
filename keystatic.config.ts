@@ -15,6 +15,7 @@ const roleOptions = [
   { label: "Creative", value: "Creative" },
   { label: "Assistant Director", value: "Assistant Director" },
   { label: "DP / Camera", value: "DP" },
+  { label: "Videographer", value: "Videographer" },
   { label: "Editor", value: "Editor" },
   { label: "Colourist", value: "Colourist" },
 ] as const;

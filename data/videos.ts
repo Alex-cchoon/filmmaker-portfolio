@@ -7,10 +7,11 @@ export type Role =
   | "Creative"
   | "Assistant Director"
   | "DP"
+  | "Videographer"
   | "Editor"
   | "Colourist";
 
-const ROLE_ORDER: Role[] = ["Director", "Producer", "Creative", "Assistant Director", "DP", "Editor", "Colourist"];
+const ROLE_ORDER: Role[] = ["Director", "Producer", "Creative", "Assistant Director", "DP", "Videographer", "Editor", "Colourist"];
 
 export type Category = "Commercial" | "Documentary" | "Corporate" | "Broadcast" | "Other";
 const CATEGORY_ORDER: Category[] = ["Commercial", "Documentary", "Corporate", "Broadcast", "Other"];
