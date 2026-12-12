@@ -233,6 +233,34 @@ projects:
     thumbnail: nx-recycling/cover.jpg
     trimBorder: false
   - title:
+      name: Singapore Day Off — WILD
+      slug: singapore-day-off
+    url: https://www.instagram.com/reel/DgzTeHiMQnG/
+    moreVideos:
+      - https://www.instagram.com/reel/DfHPO53MPvn/
+      - https://www.instagram.com/reel/DZUiA2siWW8/
+      - https://www.instagram.com/reel/DWfy4xREbFs/
+    thumbnail: singapore-day-off/cover.jpg
+    trimBorder: false
+    client: WILD × Resorts World Sentosa, Mandai Wildlife Reserve
+    location: Singapore
+    year: 2026
+    category: Commercial
+    format: Social series · Instagram reels
+    roles: []
+    description: 싱가포르 DAY OFF! (Singapore Day Off), a social series with WILD. Korean talent spend a day off in Singapore and share their itinerary, released as Instagram reels for Resorts World Sentosa and Mandai Wildlife Reserve.
+    stills: []
+    stats:
+      - value: '4'
+        label: Reels
+      - value: 30K+
+        label: Likes
+    awards: []
+    slide:
+      discriminant: false
+    caseStudy:
+      discriminant: false
+  - title:
       name: Baltek
       slug: baltek
     url: https://www.youtube.com/watch?v=iALANyNEF6c

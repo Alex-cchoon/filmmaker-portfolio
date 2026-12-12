@@ -81,6 +81,7 @@ export default async function ProjectPage({ params }: Params) {
 
       {/* Role + about */}
       <section className="px-6 md:px-8 max-w-[1100px] mx-auto py-16 md:py-20 flex flex-wrap gap-x-16 gap-y-10">
+{v.roles.length > 0 && (
         <div className="flex-[0_0_220px]">
           <Label>My role</Label>
           <ul className="flex flex-col gap-1.5 font-serif text-2xl">
@@ -89,6 +90,7 @@ export default async function ProjectPage({ params }: Params) {
             ))}
           </ul>
         </div>
+        )}
         <div className="flex-[1_1_480px] flex flex-col gap-8">
           {v.caseStudy?.quote && (
             <blockquote className="font-serif italic text-[clamp(26px,2.6vw,36px)] leading-tight">“{v.caseStudy.quote}”</blockquote>
